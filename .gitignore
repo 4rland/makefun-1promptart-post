@@ -1,0 +1,7 @@
+build/scenes/
+build/seg*.mp4
+build/segments.txt
+build/narration.wav
+build/audio/*.wav
+build/video-silent.mp4
+out/
